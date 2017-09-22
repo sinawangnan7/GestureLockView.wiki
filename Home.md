@@ -94,4 +94,12 @@
 | press_image | 按下状态点图片 | app:press_image | `setPressImageResource(@DrawableRes int pressImageId)`  |
 | error_image | 出错状态点图片 | app:error_image | `setErrorImageResource(@DrawableRes int errorImageId)`  |
 
+**normal_image、press_image、error_image**修改效果演示：
+
+![copy_image](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/copy_image.gif)
+
+> 注意事项：<br />
+> 1.XML引用仅支持图片资源，不支持Shape和Selector。<br />
+> 2.有图片资源时，优先显示图片，不显示绘制(图片的优先权更高)。<br />
+> 3.使用图片显示的视图也支持动画效果,但动画效果是固定的，只有animation_duration起效果，animation_scale_mode和animation_scale_rate不起效果。
 ---
