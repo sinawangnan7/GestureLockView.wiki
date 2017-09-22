@@ -1,1 +1,0 @@
-# GestureLockView手势监听器设置
