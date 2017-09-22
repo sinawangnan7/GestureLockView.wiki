@@ -98,6 +98,7 @@
 
 > 注意事项：<br />
 > 1.XML引用仅支持图片资源，不支持Shape和Selector。<br />
-> 2.有图片资源时，优先显示图片，不显示绘制(图片的优先权更高)。<br />
-> 3.使用图片显示的视图也支持动画效果,但动画效果是固定的，只有animation_duration起效果，animation_scale_mode和animation_scale_rate不起效果。
+> 2.有图片资源时，优先显示图片。<br />
+> 3.建议使用正方形或圆形图片，矩形图片缩放可能会变形。
+> 4.使用图片显示的视图也支持动画效果,但动画效果是固定的，只有animation_duration起效果，animation_scale_mode和animation_scale_rate不起效果。
 ---
