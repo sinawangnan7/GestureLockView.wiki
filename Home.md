@@ -1,6 +1,4 @@
-# GestureLockView Wiki
-
-**GestureLockView 自定义属性说明:**
+# GestureLockView 自定义属性说明
 
 ---
 
