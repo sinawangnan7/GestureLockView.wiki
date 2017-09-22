@@ -82,7 +82,7 @@
 | is_use_vibrate | 是否使用震动 | app:is_use_vibrate | `setUseVibrate(boolean isUseVibrate)`  |
 | vibrate_duration | 震动时长 | app:vibrate_duration | `setVibrateDuration(long duration)`  |
 
-> 注：vibrate_duration单位为**毫秒**。
+> 注：vibrate_duration单位为**毫秒**，*不设置默认40毫秒*。
 
 ---
 
