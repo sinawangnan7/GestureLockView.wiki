@@ -70,7 +70,7 @@
 
 各属性修改演示：
 
-![animation.gif](http://upload-images.jianshu.io/upload_images/2693519-3a4587c62f003028.gif?imageMogr2/auto-orient/strip)
+![animation.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/animation.gif)
 
 > 注意事项：<br />
 > 1.animation_duration的单位是**毫秒**。<br />
