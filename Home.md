@@ -22,7 +22,7 @@
 
 ![line_thickness.gif](http://upload-images.jianshu.io/upload_images/2693519-5a3326ef31f138e6.gif?imageMogr2/auto-orient/strip)
 
-> 注:line_thickness 取值范围为[0,正无穷）,**不设置默认1dp**。
+> 注: line_thickness 取值范围为[0,正无穷）,**不设置默认1dp**。
 
 ---
 | attr属性 | 含义 | XML配置 | Java代码 |
