@@ -131,3 +131,63 @@ mGestureLockView.setPainter(new Painter() {
 > - 仿360系统桌面绘制者（3行绘制代码）: [System360Painter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/System360Painter.java)
 > - 仿京东金融绘制者（9行绘制代码）: [JDFinancePainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/JDFinancePainter.java)
 > - 手势解锁绘制者（25行绘制代码）: [GestureLockPainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/GestureLockPainter.java)
+
+补充：绘制连线的方法默认已实现，无需开发者再次实现，但是如果绘制连线的效果开发者不满意或者需要拓展（像支付宝的箭头效果），开发者可自定义绘线方法，代码如下：
+
+```
+// 设置自定义绘制者
+mGestureLockView.setPainter(new Painter() {
+
+    // 绘制点的方法（略） ......
+    
+    /**
+     * 绘制连线
+     *
+     * @param points   点集合（已被按下的点）
+     * @param eventX   事件X坐标（当前触摸位置）
+     * @param eventY   事件Y坐标（当前触摸位置）
+     * @param lineSize 线的粗细值
+     * @param canvas   画布
+     */
+    @Override
+    public void drawLines(List<Point> points, float eventX, float eventY, int lineSize, Canvas canvas) {
+        super.drawLines(points, eventX, eventY, lineSize, canvas);
+    }
+});
+```
+
+绘制连线的方法没有提供画笔（Paint），需要开发者区分点状态获取不同的画笔如下：
+
+```
+// 设置自定义绘制者
+mGestureLockView.setPainter(new Painter() {
+
+    // 绘制点的方法（略） ......
+
+    /**
+     * 绘制连线
+     *
+     * @param points   点集合（已被按下的点）
+     * @param eventX   事件X坐标（当前触摸位置）
+     * @param eventY   事件Y坐标（当前触摸位置）
+     * @param lineSize 线的粗细值
+     * @param canvas   画布
+     */
+    @Override
+    public void drawLines(List<Point> points, float eventX, float eventY, int lineSize, Canvas canvas) {
+        super.drawLines(points, eventX, eventY, lineSize, canvas);
+
+        // 区分状态获取不同的画笔
+        Paint paint = null;
+        if(points.get(0).status == Point.POINT_PRESS_STATUS){ // 按下状态
+            paint = mPressPaint;
+        } else if (points.get(0).status == Point.POINT_ERROR_STATUS){ // 出错状态
+            paint = mErrorPaint;
+        }
+        // TODO 开始自己的绘制逻辑
+    }
+});
+```
+
+> 自定义Painter(连线)代码参考:
+> - 仿360系统桌面绘制者（3行绘制代码）: [System360Painter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/System360Painter.java)
