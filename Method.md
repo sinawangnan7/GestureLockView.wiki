@@ -1,6 +1,6 @@
-# GestureLockView可使用方法
+# GestureLockView方法说明
 
-> 属性修改的方法略过，请参看 [Github Wiki Attr]()
+> 相关属性修改的方法略过，具体请参看 [Github Wiki Attr](https://github.com/sinawangnan7/GestureLockView/wiki/Attr)
 
 ```
 // 从XML视图中获取GestureLockView 
