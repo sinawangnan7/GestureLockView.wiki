@@ -48,7 +48,7 @@
 
 ---
 
-## 方法细节使用说明
+## 方法细节说明
 
 **1.手势监听器设置方法: setGestureLockListener(OnGestureLockListener listener)**
 
@@ -87,4 +87,41 @@ mGestureLockView.setGestureLockListener(new OnGestureLockListener() {
 
     }
 });
+```
+
+**2.自定义绘制方法: setPainter(Painter painter)**
+
+```
+        mGestureLockView = (GestureLockView) findViewById(R.id.glv);
+        mGestureLockView.setPainter(new Painter() {
+
+            /**
+             * 绘制正常状态的点
+             * 
+             * @param point       点对象 中心坐标（point.x，point.y）半径 point.radius
+             * @param canvas      画布
+             * @param normalPaint 正常状态的画笔
+             */
+            @Override
+            public void drawNormalPoint(Point point, Canvas canvas, Paint normalPaint) {
+                
+            }
+
+            /**
+             * 绘制按下状态的点 (参数说明类比drawNormalPoint)
+             */
+            @Override
+            public void drawPressPoint(Point point, Canvas canvas, Paint pressPaint) {
+
+            }
+
+            /**
+             * 绘制错误状态的点 (参数说明类比drawNormalPoint)
+             */
+            @Override
+            public void drawErrorPoint(Point point, Canvas canvas, Paint errorPaint) {
+
+            }
+        });
+    }
 ```
