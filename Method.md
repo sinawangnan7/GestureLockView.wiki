@@ -2,11 +2,15 @@
 
 > 相关属性修改的方法略过，具体请参看 [Github Wiki Attr](https://github.com/sinawangnan7/GestureLockView/wiki/Attr)
 
+## 方法总览
+
 | 方法名 | 作用 |
 | :-----: |:---:|
 | getRadius() | 获取半径值 |
 
 > 补充：GestureLockView执行完onSizeChanged(w, h, oldw, oldh)方法后mRadius才有值。
+
+---
 
 | 方法名 | 作用 |
 | :-----: |:---:|
@@ -14,25 +18,35 @@
 
 > 补充：设置后会一直显示错误状态。
 
+---
+
 | 方法名 | 作用 |
 | :-----: |:---:|
 | showErrorStatus(long millisecond) | 显示错误状态多少毫秒 |
 
 > 补充：显示错误状态millisecond毫秒后还原至初始状态
 
+---
+
 | 方法名 | 作用 |
 | :-----: |:---:|
 | clearView() |  清理视图至初始状态 |
 
+---
+
 | 方法名 | 作用 |
 | :-----: |:---:|
 | setGestureLockListener(OnGestureLockListener listener) | 设置手势监听器 |
+
+---
 
 | 方法名 | 作用 |
 | :-----: |:---:|
 | setPainter(Painter painter)  | 设置绘制者 |
 
 > 补充：自定义绘制时使用该方法
+
+---
 
 ```
 // 从XML视图中获取GestureLockView 
