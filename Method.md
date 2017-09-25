@@ -1,4 +1,6 @@
-# GestureLockView手势监听器设置
+# GestureLockView可使用方法
+
+> 属性修改的方法略过，请参看 [Github Wiki Attr]()
 
 ```
 // 从XML视图中获取GestureLockView 
