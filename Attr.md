@@ -33,7 +33,7 @@
 
 **normal_color、press_color、error_color**修改效果演示:
 
-![modify_color.gif](http://upload-images.jianshu.io/upload_images/2693519-a4926a8e05363d5e.gif?imageMogr2/auto-orient/strip)
+![modify_color.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/modify_color.gif)
 
 ---
 
