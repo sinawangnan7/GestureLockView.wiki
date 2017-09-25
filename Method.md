@@ -111,7 +111,7 @@ mGestureLockView.setPainter(new Painter() {
     }
 
     /**
-     * 绘制按下状态的点 (参数说明类比drawNormalPoint)
+     * 绘制按下状态的点 (参数解释类比上方)
      */
     @Override
     public void drawPressPoint(Point point, Canvas canvas, Paint pressPaint) {
@@ -119,7 +119,7 @@ mGestureLockView.setPainter(new Painter() {
     }
 
     /**
-     * 绘制错误状态的点 (参数说明类比drawNormalPoint)
+     * 绘制错误状态的点 (参数解释类比上方)
      */
     @Override
     public void drawErrorPoint(Point point, Canvas canvas, Paint errorPaint) {
