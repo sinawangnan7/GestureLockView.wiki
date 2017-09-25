@@ -130,4 +130,4 @@ mGestureLockView.setPainter(new Painter() {
 > 自定义Painter代码参考:
 > - 仿360系统桌面绘制者（3行绘制代码）: [System360Painter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/System360Painter.java)
 > - 仿京东金融绘制者（9行绘制代码）: [JDFinancePainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/JDFinancePainter.java)
-> - 手势解锁框架默认绘制者（9行绘制代码）: [GestureLockView](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/JDFinancePainter.java)
+> - 手势解锁绘制者（25行绘制代码）: [GestureLockPainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/GestureLockPainter.java)
