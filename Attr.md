@@ -45,7 +45,7 @@
 
 ![is_show_guides.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/is_show_guides.gif)
 
-> 注：is_show_guides仅用于显示视图边界，辅助开发者进行开发，作品完成时可隐藏掉辅助线。
+> 注：is_show_guides仅用于显示视图边界，不需要时可隐藏掉，**默认隐藏**。
 
 ---
 
