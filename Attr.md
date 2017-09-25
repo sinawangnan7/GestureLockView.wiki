@@ -55,7 +55,7 @@
 
 **is_line_top**修改效果演示：
 
-![is_line_top.gif](http://upload-images.jianshu.io/upload_images/2693519-16d61d68739015c6.gif?imageMogr2/auto-orient/strip)
+![is_line_top.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/is_line_top.gif)
 
 ---
 
