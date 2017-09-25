@@ -100,8 +100,8 @@
 ![copy_image](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/copy_image.gif)
 
 > 注意事项：<br />
-> 1.XML引用仅支持图片资源，不支持Shape和Selector。<br />
+> 1.仅支持图片资源，不支持Shape和Selector。<br />
 > 2.有图片资源时，优先显示图片。<br />
-> 3.矩形图片会居中剪裁。<br />
+> 3.使用矩形图片时会居中剪裁。<br />
 > 4.使用图片显示的视图也支持动画效果,但动画效果是固定的（与绘制动画的策略不同），只有animation_duration起效果，animation_scale_mode和animation_scale_rate是不起效果的。
 ---
