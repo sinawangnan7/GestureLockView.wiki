@@ -156,7 +156,7 @@ mGestureLockView.setPainter(new Painter() {
 });
 ```
 
-绘制连线的方法没有提供画笔（Paint），需要开发者区分点状态从父类Painter获取不同的画笔如下：
+绘制连线的方法没有提供画笔（Paint），需要开发者区分点状态从父类Painter获取不同的画笔，代码如下：
 
 ```
 // 设置自定义绘制者
