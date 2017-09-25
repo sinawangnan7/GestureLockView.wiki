@@ -127,3 +127,6 @@ mGestureLockView.setPainter(new Painter() {
     }
 });
 ```
+> 自定义代码参考:
+> [GestureLockViewPainter]()（手势解锁默认绘制者）
+> [GestureLockViewPainter]()（手势解锁默认绘制者）
