@@ -48,6 +48,10 @@
 
 ---
 
+## 方法细节使用说明
+
+**1.手势监听器设置方法: setGestureLockListener(OnGestureLockListener listener)**
+
 ```
 // 从XML视图中获取GestureLockView 
 mGestureLockView = (GestureLockView) findViewById(R.id.glv);
