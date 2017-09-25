@@ -20,7 +20,7 @@
 
 **line_thickness** 修改效果演示：
 
-![line_thickness.gif](http://upload-images.jianshu.io/upload_images/2693519-5a3326ef31f138e6.gif?imageMogr2/auto-orient/strip)
+![line_thickness.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/line_thickness.gif)
 
 > 注: line_thickness 取值范围为[0,正无穷）,**不设置默认1dp**。
 
