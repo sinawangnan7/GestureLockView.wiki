@@ -72,9 +72,9 @@
 
 > 注意事项：<br />
 > 1.animation_duration的单位是**毫秒**。<br />
-> 2.animation_scale_mode有两种缩放模式:<br />
-> - normal: 由放大/缩小状态还原至初始状态;<br />
-> - reverse: 先放大/缩小,再还原至初始状态。<br />
+> 2.animation_scale_mode有两种缩放模式:
+> - normal: 由放大/缩小状态还原至初始状态;
+> - reverse: 先放大/缩小,再还原至初始状态。
 > 3.animation_scale_rate用于控制是显示缩小动画还是放大动画。建议取值范围为[0,1)和(1，2]，**默认取值1.5F**。
 
 ---
