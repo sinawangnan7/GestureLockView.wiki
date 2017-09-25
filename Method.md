@@ -132,7 +132,7 @@ mGestureLockView.setPainter(new Painter() {
 > - 仿京东金融绘制者（9行绘制代码）: [JDFinancePainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/JDFinancePainter.java)
 > - 手势解锁绘制者（25行绘制代码）: [GestureLockPainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/GestureLockPainter.java)
 
-补充：绘制连线的方法默认已实现，无需开发者再次实现，但是如果绘制连线的效果开发者不满意或者需要拓展（像支付宝的箭头效果），开发者可自定义绘线方法，代码如下：
+补充：**绘制连线的方法默认已实现，无需开发者再次实现，但是如果绘制连线的效果开发者不满意或者需要拓展（像支付宝的箭头效果），开发者可自定义绘线方法**，代码如下：
 
 ```
 // 设置自定义绘制者
@@ -156,7 +156,7 @@ mGestureLockView.setPainter(new Painter() {
 });
 ```
 
-绘制连线的方法没有提供画笔（Paint），需要开发者区分点状态获取不同的画笔如下：
+绘制连线的方法没有提供画笔（Paint），需要开发者区分点状态从父类Painter获取不同的画笔如下：
 
 ```
 // 设置自定义绘制者
@@ -189,5 +189,5 @@ mGestureLockView.setPainter(new Painter() {
 });
 ```
 
-> 自定义Painter(连线)代码参考:
-> - 仿360系统桌面绘制者（3行绘制代码）: [System360Painter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/System360Painter.java)
+> 自定义Painter(包含自定义连线)代码参考:
+> - 仿支付宝绘制者: [AliPayPainter](https://github.com/sinawangnan7/GestureLockView/blob/master/library/src/main/java/com/wangnan/library/painter/AliPayPainter.java)
