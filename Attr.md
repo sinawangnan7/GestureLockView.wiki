@@ -7,8 +7,7 @@
 | radius_ratio | 半径比例 | app:radius_ratio | `setRadiusRatio(float radiusRatio)` |
 
 **radius_ratio** 用于控制点半径大小（半径指绘制半径和有效触摸半径）,修改效果演示:
-
-![radius_ratio.gif](http://upload-images.jianshu.io/upload_images/2693519-17f1d10e97b93e33.gif?imageMogr2/auto-orient/strip)
+![radius_ratio.gif](https://github.com/sinawangnan7/GestureLockView/blob/master/gif/radius_ratio.gif)
 
 > 注意事项:<br />
 > 1.radius_ratio 值类型为 **float**。<br />
