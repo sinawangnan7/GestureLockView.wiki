@@ -36,4 +36,4 @@
 >
 > 注2：color为圆点的颜色值。
 >
-> 注3：完整使用案例请参看[AliPayGestureLockActivity](https://github.com/sinawangnan7/GestureLockView/blob/master/app/src/main/java/com/wangnan/gesturelockview/activity/AliPayGestureLockActivity.java)
+> 注3：完整使用案例请参看 [AliPayGestureLockActivity](https://github.com/sinawangnan7/GestureLockView/blob/master/app/src/main/java/com/wangnan/gesturelockview/activity/AliPayGestureLockActivity.java)
