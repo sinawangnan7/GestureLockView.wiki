@@ -22,13 +22,14 @@
 | thumbnail_ratio | 缩略图圆点半径比例 | app:thumbnail_ratio | `setRadiusRatio(float radiusRatio)` |
 | thumbnail_color | 缩略图默认颜色（起始颜色） | app:thumbnail_color | `setNormalColor(@ColorInt int normalColor)` |
 
-> 注：thumbnail_ratio为圆点半径比例，取值范围[0,1]。
+> 注1：thumbnail_ratio为圆点半径比例，取值范围[0,1]，不设置默认0.6F,该属性会影响圆点的大小。
+> 注2：thumbnail_color为缩略图起始颜色,不设置默认使用Color.GRAY（灰色）。
 
 **使用方法说明：**
-
 
 | 方法名 | 作用 |
 | :-----: |:---:|
 | setThumbnailView(String number, @ColorInt int color) | 设置缩略图样式 |
 
-> 注：number为数字序列（0~9位数字字符串，不满足条件不处理）
+> 注1：number为数字序列（0~9位数字字符串，不满足条件不处理）
+> 注2：color为圆点的颜色值。
