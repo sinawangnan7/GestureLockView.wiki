@@ -32,7 +32,7 @@
 | :-----: |:---:|
 | setThumbnailView(String number, @ColorInt int color) | 设置缩略图样式 |
 
-> 注1：number为数字序列（0~9位数字字符串，不满足条件不处理）
+> 注1：number为数字序列（0~9位数字字符串，不满足条件该方法无效）
 >
 > 注2：color为圆点的颜色值。
 >
